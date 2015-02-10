@@ -29,3 +29,12 @@ If you don't want to use the prepared benchmark image and you want to build your
         field9 blob);`
 
 Once the db is installed we may check if the benchmark works with `./bin/ycsb shell basic`
+
+# Running the benchmark
+Once you have prepared your own benchmark image, or if on the other hand you are using the prepared YCBS-OpenStack image you must follow these steps:
+
+1. Ensure that the cassandra db is running. You may do this by checking if the `cqlsh` connects to the db server or by using `ps aux | grep cassandra`. If cassandra is not running, launch it by simply using `sudo cassandra`.
+
+2. Decide the type of workload you are going to use for your experiment by modifying any of the text files in ´YCSB-compilation/workloads´.
+
+3. Load the data for the experiment by going to the YCSB directory and running: `./bin/ycsb load cassandra-cql -P workloads/workloadb`
