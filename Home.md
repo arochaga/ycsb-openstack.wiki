@@ -11,9 +11,11 @@ If you don't want to use the prepared benchmark image and you want to build your
 
 4. Install the db you will use for your experiments. In our case, we install apache cassandra for our testing environment. In order to be compatible with the db layer, we must use a CQL-compatible cassandra version.
 
-5. Create the following table and keyspace for the experiments using the ´cqlsh´ tool. 
-`create keyspace ycsb WITH REPLICATION = {'class' : 'SimpleStrategy', 'replication_factor': 1 };
- create table ycsb.usertable (
+5. Create the following table and keyspace for the experiments using the ´cqlsh´ tool.
+ 
+`create keyspace ycsb WITH REPLICATION = {'class' : 'SimpleStrategy', 'replication_factor': 1 };`
+
+`create table ycsb.usertable (
         y_id varchar primary key,
         field0 blob,
         field1 blob,
@@ -24,6 +26,6 @@ If you don't want to use the prepared benchmark image and you want to build your
         field6 blob,
         field7 blob,
         field8 blob,
-        field9 blob);
-`
-5. Once the db is installed we may check if the benchmark works with `./bin/ycsb shell basic`
+        field9 blob);`
+
+Once the db is installed we may check if the benchmark works with `./bin/ycsb shell basic`
