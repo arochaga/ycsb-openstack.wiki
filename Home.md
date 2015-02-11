@@ -31,7 +31,7 @@ If you don't want to use the prepared benchmark image and you want to build your
 Once the db is installed we may check if the benchmark works with `./bin/ycsb shell basic`
 
 # Running the benchmark
-Once you have prepared your own benchmark image, or if on the other hand you are using the prepared YCBS-OpenStack image you must follow these steps:
+Once you have prepared your own benchmark image, or if on the other hand you are using the prepared YCBS-OpenStack image, you must follow these steps:
 
 1. Ensure that the cassandra db is running. You may do this by checking if the `cqlsh` connects to the db server or by using `ps aux | grep cassandra`. If cassandra is not running, launch it by simply using `sudo cassandra`.
 
