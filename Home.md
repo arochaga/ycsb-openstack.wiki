@@ -35,6 +35,8 @@ Once you have prepared your own benchmark image, or if on the other hand you are
 
 1. Ensure that the cassandra db is running. You may do this by checking if the `cqlsh` connects to the db server or by using `ps aux | grep cassandra`. If cassandra is not running, launch it by simply using `sudo cassandra`.
 
-2. Decide the type of workload you are going to use for your experiment by modifying any of the text files in ´YCSB-compilation/workloads´.
+2. Decide the type of workload you are going to use for your experiment by modifying any of the text files in ´YCSB-compilation/workloads´. It's really important that you specify in `host_ip` the IP address of the db that will be accessed by the benchmark. Generally we access to a local db so `host_ip=127.0.0.1`
 
-3. Load the data for the experiment by going to the YCSB directory and running: `./bin/ycsb load cassandra-cql -P workloads/workloadb`
+3. Load data in the db for the experiment by going to the YCSB directory and running: `./bin/ycsb load cassandra-cql -P workloads/workloadb`
+
+4. Run the benchmark using `./bin/ycsb run cassandra cql -P workloads/workloadb -target 100 -threads 10`. You must determine the correct workload file for your experiment, the number of target users you want and the number of parallel threads that will be simultaneously accessing to the db. 
