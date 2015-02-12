@@ -51,3 +51,6 @@ The usage of the script is really simple:
 * `-target` also an optional argument and specifies the target number of operation per minutes that the benchmark should try to achieve. `default = 100`
 
 #Running an OpenStack automate experiment
+### Isolate OpenStack Experiment
+
+### Automate OpenStack Experiment
