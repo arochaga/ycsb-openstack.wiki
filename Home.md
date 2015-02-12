@@ -46,7 +46,7 @@ A script called `ycsb-experiment.sh` has been done to automate the steps needed 
 
 The usage of the script is really simple:
 `./ycsb-experiment workload_file -threads 10 -target 100`
-* `workload_file` should be a file located in ´YCSB-compilation/workloads specifying the attributes of the workload's experiment
+* `workload_file` should be a file located in `YCSB-compilation/workloads` specifying the attributes of the workload's experiment
 * `-threads` is an optional argument and specifies the number of threads that will query the db simultaneously. `default = 1`
 * `-target` also an optional argument and specifies the target number of operation per minutes that the benchmark should try to achieve. `default = 100`
 
