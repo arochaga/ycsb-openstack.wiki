@@ -39,7 +39,15 @@ Once you have prepared your own benchmark image, or if on the other hand you are
 
 3. Load data in the db for the experiment by going to the YCSB directory and running: `./bin/ycsb load cassandra-cql -P workloads/workloadb`
 
-4. Run the benchmark using `./bin/ycsb run cassandra cql -P workloads/workloadb -target 100 -threads 10`. You must determine the correct workload file for your experiment, the number of target users you want and the number of parallel threads that will be simultaneously accessing to the db. 
+4. Run the benchmark using `./bin/ycsb run cassandra cql -P workloads/workloadb -target 100 -threads 10`. You must determine the correct workload file for your experiment, the number of target operation per minute you want and the number of parallel threads that will be simultaneously accessing to the db. 
 
-#Automating and experiment
+#Automating an experiment
 A script called `ycsb-experiment.sh` has been done to automate the steps needed to run the benchmark including the initialization of the database. This script allows the design of complex experiments in cloud environments with several independent virtual machines like OpenStack without human interaction. The script may be downloaded from the repository in case you have built your own cloud image, or in `/home/centos/ycsb-experiment.sh` if you are using the already built image.
+
+The usage of the script is really simple:
+`./ycsb-experiment workload_file -threads 10 -target 100`
+* `workload_file` should be a file located in ´YCSB-compilation/workloads specifying the attributes of the workload's experiment
+* `-threads` is an optional argument and specifies the number of threads that will query the db simultaneously. `default = 1`
+* `-target` also an optional argument and specifies the target number of operation per minutes that the benchmark should try to achieve. `default = 100`
+
+#Running an OpenStack automate experiment
