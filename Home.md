@@ -52,5 +52,17 @@ The usage of the script is really simple:
 
 #Running an OpenStack automate experiment
 ### Isolate OpenStack Experiment
+To run an isolate OpenStack Experiment where you only have to run a few virtual machines with the benchmark independently, yo may do it through the Horizon dashboard or running the following commands in OpenStack's command-line interface:
+
+`nova boot --flavor 2 --image ycsb-cloud-final --key-name SSH-KEY --user-data
+INIT-SCRIPT.SH                                                                   
+--security-groups default VM-NAME --nic net-id=NET-ID`
+
+`nova floating-ip-associate VM-NAME FLOATING-IP`
+
+You must change the attributes according to you OpenStack config and the characteristics of your experiment
+
+
+
 
 ### Automate OpenStack Experiment
