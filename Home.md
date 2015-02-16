@@ -60,9 +60,7 @@ INIT-SCRIPT.SH
 
 `nova floating-ip-associate VM-NAME FLOATING-IP`
 
-You must change the attributes according to you OpenStack config and the characteristics of your experiment
-
-
+You must change the attributes according to your OpenStack config and the characteristics of your experiment
 
 
 ### Automate OpenStack Experiment
