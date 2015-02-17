@@ -30,6 +30,9 @@ If you don't want to use the prepared benchmark image and you want to build your
 
 Once the db is installed we may check if the benchmark works with `./bin/ycsb shell basic`
 
+6. You may save your image from OpenStack glance into a file using:
+´glance --os-image-api-version 2 image-download --file FILE-NAME IMAGE-TO-SAVE-ID´
+
 # Running the benchmark
 Once you have prepared your own benchmark image, or if on the other hand you are using the prepared YCBS-OpenStack image, you must follow these steps:
 
